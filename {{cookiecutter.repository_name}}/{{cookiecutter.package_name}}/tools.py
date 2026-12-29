@@ -1,7 +1,7 @@
 """The {{ cookiecutter.extension_name }} extension's tools."""
 {% if cookiecutter.starter == "web-api" %}
 from pydantic import JsonValue
-from smarter.apps.llmtool.extension import ExtensionContext, ExtensionToolError, SmarterExtensionTool
+from smarter.apps.backoffice.llmtool.extension import ExtensionContext, ExtensionToolError, SmarterExtensionTool
 
 from .models import {{ cookiecutter.tool_class }}Arguments, {{ cookiecutter.tool_class }}Result
 from .services import ServiceError, search
@@ -41,7 +41,7 @@ class {{ cookiecutter.tool_class }}(SmarterExtensionTool):
         return {{ cookiecutter.tool_class }}Result(query=arguments.query, results=results).model_dump(mode="json")
 {%- else %}
 from pydantic import BaseModel, Field, JsonValue
-from smarter.apps.llmtool.extension import ExtensionContext, ExtensionToolError, SmarterExtensionTool
+from smarter.apps.backoffice.llmtool.extension import ExtensionContext, ExtensionToolError, SmarterExtensionTool
 
 MAX_CHARACTERS = 100_000
 """The longest text accepted, so that one call can't hold a platform worker for long."""

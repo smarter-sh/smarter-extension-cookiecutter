@@ -9,7 +9,7 @@
   "tool_class": "{{ cookiecutter.tool_name | replace('_', ' ') | title | replace(' ', '') }}",
   "cache_ttl": "0",
   "timeout": "30",
-  "requires_smarter": ">=0.27",
+  "requires_smarter": ">=1.12",
   "author_name": "Your Name",
   "author_email": "you@example.com",
   "github_owner": "your-github-account",

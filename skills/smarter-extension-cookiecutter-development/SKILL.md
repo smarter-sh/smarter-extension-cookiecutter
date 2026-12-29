@@ -79,7 +79,7 @@ state the standard for authors; keep them in step with it.
 Every question has a default, so `cookiecutter --no-input` always works (CI relies on it). A new
 question needs: a default, a `__prompts__` entry, a check in `pre_gen_project.py` if a bad answer
 would produce an extension Smarter refuses (copy the rule from Smarter's
-`smarter.apps.llmtool.extension.manifest` or `protocol`), a test in `test_bake.py`, and a row in
+`smarter.apps.backoffice.llmtool.extension.manifest` or `protocol`), a test in `test_bake.py`, and a row in
 the README's table.
 
 ## Testing

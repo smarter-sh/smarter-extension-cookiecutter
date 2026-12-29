@@ -37,7 +37,7 @@ It asks:
 | `tool_class`                  | from the tool name            | The tool's Python class                                                                                                                     |
 | `cache_ttl`                   | 0                             | Seconds to cache results. Only for a tool that changes nothing and answers the same whoever asks                                            |
 | `timeout`                     | 30                            | Seconds a call may run, 1 to 300                                                                                                            |
-| `requires_smarter`            | `>=0.27`                      | The Smarter versions it works with                                                                                                          |
+| `requires_smarter`            | `>=1.12`                      | The Smarter versions it works with                                                                                                          |
 | `author_name`, `author_email` |                               | You                                                                                                                                         |
 | `github_owner`                |                               | The GitHub user or organization of the repository                                                                                           |
 | `publisher_id`                | the GitHub owner              | Your publisher id in the [registry](https://github.com/smarter-sh/extensions-registry)                                                      |

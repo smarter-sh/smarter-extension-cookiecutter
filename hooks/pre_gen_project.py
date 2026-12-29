@@ -12,9 +12,13 @@ import re
 import sys
 
 SLUG = re.compile(r"^[a-z][a-z0-9]*(-[a-z0-9]+)*$")
-"""A slug, as ``smarter.apps.llmtool.extension.manifest`` accepts it: lowercase words separated by single hyphens."""
+"""A slug: lowercase words separated by single hyphens. See ``smarter.apps.backoffice.llmtool.extension.manifest``."""
 TOOL_NAME = re.compile(r"^[A-Za-z][A-Za-z0-9_]{0,47}$")
-"""A tool name, as ``smarter.apps.llmtool.extension.protocol`` accepts it: a letter, then letters, digits and underscores."""
+"""
+A tool name: a letter, then letters, digits and underscores.
+
+See ``smarter.apps.backoffice.llmtool.extension.protocol``.
+"""
 PUBLISHER = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 """A publisher id, as the Smarter Extension registry accepts it: lowercase letters, digits and hyphens."""
 EMAIL = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
