@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.4](https://github.com/smarter-sh/smarter-extension-cookiecutter/compare/v1.0.3...v1.0.4) (2026-12-30)
+
+### Bug Fixes
+
+* **template:** import the Extension api from its current path ([ac85e60](https://github.com/smarter-sh/smarter-extension-cookiecutter/commit/ac85e6022b636ab7c81332ebc90448d8a61d475e))
+
 ## [1.0.3](https://github.com/smarter-sh/smarter-extension-cookiecutter/compare/v1.0.2...v1.0.3) (2026-11-26)
 
 ### Bug Fixes
